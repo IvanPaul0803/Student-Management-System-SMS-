@@ -1,0 +1,33 @@
+/* DELETE STUDENT STYLES */
+*{ box-sizing:border-box; margin:0; padding:0; }
+body{ font-family:Arial,sans-serif; background:#f0f4f8; }
+
+.navbar{ background:#1a56a0; padding:14px 32px; display:flex; align-items:center; justify-content:space-between; }
+.navbar-brand{ color:#fff; font-size:18px; font-weight:600; text-decoration:none; }
+.navbar-right{ display:flex; gap:16px; align-items:center; }
+.nav-link, .logout-btn{ text-decoration:none; font-size:13px; }
+.nav-link{ color:#bfdbfe; }
+.nav-link:hover{ color:#fff; }
+.logout-btn{ background:rgba(255,255,255,.15); color:#fff; padding:7px 16px; border-radius:6px; }
+.logout-btn:hover{ background:rgba(255,255,255,.25); }
+
+.container{ max-width:500px; margin:60px auto; padding:0 20px; }
+.card{ background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:40px 32px; text-align:center; }
+.warning-icon{ font-size:56px; margin-bottom:16px; }
+.card-title{ font-size:20px; font-weight:600; color:#1a1a2e; margin-bottom:8px; }
+.card-sub{ font-size:14px; color:#6b7280; margin-bottom:24px; line-height:1.6; }
+
+.student-info{ background:#fef2f2; border:1px solid #fecaca; border-radius:10px; padding:16px 20px; margin-bottom:28px; text-align:left; }
+.info-row{ display:flex; justify-content:space-between; font-size:13px; padding:5px 0; border-bottom:1px solid #fecaca; }
+.info-row:last-child{ border-bottom:none; }
+.info-label{ color:#991b1b; font-weight:500; }
+.info-value{ color:#1a1a2e; }
+
+.warning-text{ background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:10px 16px; font-size:13px; color:#92400e; margin-bottom:28px; }
+
+.btn-row{ display:flex; gap:12px; justify-content:center; }
+.btn-danger, .btn-cancel{ padding:12px 28px; border-radius:8px; font-size:14px; text-decoration:none; transition:background .2s; }
+.btn-danger{ background:#dc2626; color:#fff; border:none; font-weight:500; cursor:pointer; }
+.btn-danger:hover{ background:#b91c1c; }
+.btn-cancel{ background:#fff; color:#374151; border:1px solid #d1d5db; }
+.btn-cancel:hover{ background:#f9fafb; }

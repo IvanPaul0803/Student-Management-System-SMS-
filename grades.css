@@ -1,0 +1,353 @@
+/* GRADES & GPA STYLES */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f0f4f8; }
+
+.navbar {
+    background: #1a56a0;
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar-brand {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.navbar-right { display: flex; gap: 16px; align-items: center; }
+.nav-link {
+    color: #bfdbfe;
+    text-decoration: none;
+    font-size: 13px;
+}
+.nav-link:hover { color: #fff; }
+.logout-btn {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    padding: 7px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 32px auto;
+    padding: 0 20px;
+}
+.page-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+.page-sub {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+/* STUDENT SELECTOR */
+.selector-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.selector-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+.selector-select {
+    flex: 1;
+    min-width: 200px;
+    padding: 9px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+    color: #1a1a1a;
+}
+.selector-select:focus {
+    border-color: #1a56a0;
+    box-shadow: 0 0 0 3px rgba(26, 86, 160, 0.1);
+}
+.selector-btn {
+    background: #1a56a0;
+    color: #fff;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.selector-btn:hover { background: #154a8a; }
+
+/* LAYOUT */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* GPA CARD */
+.gpa-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+}
+.gpa-card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 16px;
+}
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f3f4f6;
+    margin-bottom: 16px;
+}
+.profile-photo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #1a56a0;
+}
+.profile-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #eff6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+.profile-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+.profile-course {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+/* GPA DISPLAY */
+.gpa-display {
+    text-align: center;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+.gpa-number {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+.gpa-label {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 12px;
+}
+.gpa-bar {
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.gpa-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s;
+}
+
+/* MINI STATS */
+.mini-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 16px;
+}
+.mini-stat {
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+}
+.mini-stat-num {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a56a0;
+}
+.mini-stat-lbl {
+    font-size: 11px;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+/* ADD GRADE FORM */
+.add-grade-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+}
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f3f4f6;
+}
+.form-group { margin-bottom: 14px; }
+.form-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+}
+.form-input,
+.form-select {
+    width: 100%;
+    padding: 9px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: #fff;
+    color: #1a1a1a;
+}
+.form-input:focus,
+.form-select:focus {
+    border-color: #1a56a0;
+    box-shadow: 0 0 0 3px rgba(26, 86, 160, 0.1);
+}
+.btn-add {
+    width: 100%;
+    background: #1a56a0;
+    color: #fff;
+    border: none;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 4px;
+}
+.btn-add:hover { background: #154a8a; }
+
+/* GRADES TABLE */
+.grades-table-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.grades-table-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+thead { background: #f8fafc; }
+th {
+    padding: 11px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+td {
+    padding: 11px 16px;
+    border-bottom: 1px solid #f3f4f6;
+    color: #1a1a2e;
+}
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+
+/* BADGES */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.badge-a     { background: #dcfce7; color: #166534; }   /* A  70-100 */
+.badge-bplus { background: #dbeafe; color: #1d4ed8; }   /* B+ 60-69  */
+.badge-b     { background: #ede9fe; color: #5b21b6; }   /* B  50-59  */
+.badge-c     { background: #fef3c7; color: #92400e; }   /* C  40-49  */
+.badge-f     { background: #fee2e2; color: #991b1b; }   /* F  ≤39    */
+
+.btn-del {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.btn-del:hover { background: #fee2e2; }
+
+/* MESSAGES */
+.success-box {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+.error-box {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #9ca3af;
+}
+
+@media (max-width: 700px) {
+    .two-col { grid-template-columns: 1fr; }
+}
